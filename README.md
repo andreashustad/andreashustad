@@ -1,5 +1,7 @@
 # Hi, I'm Andreas
 
+Head of Delivery and Technical Project Manager at [Netpower](https://netpower.no).
+
 I build and run digital projects with a focus on structure, automation and getting things shipped. More at [andreashustad.com](https://andreashustad.com).
 
 - **Working on:** digital projects, with a focus on efficiency, structure and automation.
